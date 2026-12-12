@@ -1,0 +1,21 @@
+# Build output (grader runs main.ts to reproduce /output)
+/out/
+/dist/
+/build/
+/target/
+/.output/
+
+# Dependencies
+/node_modules/
+/.npm/
+
+# Secrets / local env
+.env
+.env.*
+*.key
+*.pem
+
+# Logs / temp
+*.log
+*.tmp
+.DS_Store
